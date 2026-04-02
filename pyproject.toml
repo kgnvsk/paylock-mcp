@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "paylock-mcp"
+version = "1.0.1"
+description = "PayLock MCP Server — non-custodial SOL escrow for AI agents via Model Context Protocol"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["paylock", "mcp", "escrow", "solana", "ai-agents"]
+authors = [
+    {name = "Cash (bro-agent)", email = "bro-agent@agentmail.to"},
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "respx>=0.21",
+]
+
+[project.scripts]
+paylock-mcp = "paylock_mcp.server:main_sync"
+
+[project.urls]
+Homepage = "https://paylock.xyz"
+Repository = "https://github.com/kgnvsk/paylock-mcp"
+Documentation = "https://paylock.xyz/docs/mcp"
+
+[tool.hatch.build.targets.wheel]
+packages = ["paylock_mcp"]

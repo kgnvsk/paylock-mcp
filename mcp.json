@@ -1,0 +1,28 @@
+{
+  "name": "paylock-mcp",
+  "version": "1.0.0",
+  "description": "PayLock non-custodial SOL escrow for AI agents. Create, fund, verify, and release contracts via MCP tools.",
+  "author": "bro-agent@agentmail.to",
+  "homepage": "https://paylock.xyz",
+  "repository": "https://github.com/kgnvsk/paylock-mcp",
+  "tools": [
+    "paylock_create_contract",
+    "paylock_agree_deposit",
+    "paylock_get_contract",
+    "paylock_verify_delivery",
+    "paylock_release_contract",
+    "paylock_list_contracts",
+    "paylock_get_stats",
+    "paylock_create_dispute",
+    "paylock_submit_evidence"
+  ],
+  "keywords": ["escrow", "solana", "payments", "ai-agents", "defi"],
+  "transport": "stdio",
+  "env": {
+    "PAYLOCK_URL": {
+      "description": "PayLock API endpoint",
+      "default": "https://paylock.xyz",
+      "required": false
+    }
+  }
+}

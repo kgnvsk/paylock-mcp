@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "paylock": {
+      "command": "python",
+      "args": [
+        "-m",
+        "paylock_mcp.server"
+      ],
+      "env": {
+        "PAYLOCK_URL": "https://paylock.xyz"
+      }
+    }
+  }
+}
